@@ -138,7 +138,7 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; text-wrap: balance;
 
 .brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; flex-shrink: 0; }
 .brand-text { display: flex; align-items: baseline; gap: 0.55rem; }
-.brand-mark { flex: none; display: block; }
+.brand-mark { flex: none; display: block; direction: ltr; }
 .site-header.over-hero .brand-mark { outline: 1px solid rgba(255, 255, 255, 0.35); }
 
 .site-header .brand-name, .site-header .brand-sub {
